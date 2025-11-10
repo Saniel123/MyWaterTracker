@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">My Water Tracker</string>
+    <string name="btn_add_water">Drank a Glass of Water</string>
+    <string name="notif_title">My Water Tracker</string>
+</resources>
